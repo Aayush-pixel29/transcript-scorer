@@ -8,8 +8,8 @@ The application is built using **Python** and **Streamlit** for a simple, intera
 
 | Type | Link | Notes |
 | :--- | :--- | :--- |
-| **Deployed App** | `[INSERT STREAMLIT CLOUD URL HERE]` | Live application hosted on Streamlit Cloud. |
-| **Video Demo** | `[INSERT LOOM/SCREENCAST LINK HERE]` | A ~2-minute video demonstrating local run and analysis. |
+| **Deployed App** | `http://localhost:8502/` | Live application hosted on Streamlit Cloud. |
+| **Video Demo** | `https://drive.google.com/drive/folders/14iF-jmkAKgAoA4UsQMQPSITuxtfqYR7w?usp=sharing` | A ~2-minute video demonstrating local run and analysis. |
 
 ---
 
@@ -96,3 +96,4 @@ The `app.py` logic implements the following scoring mechanisms:
 | **Deactivate Venv** | `deactivate` | `deactivate` |
 | **Update Dependencies** | `pip freeze > requirements.txt` | `pip freeze > requirements.txt` |
 | **Push Changes** | `git push origin main` | `git push origin main` |
+
